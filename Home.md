@@ -31,7 +31,7 @@ exemples
    * getLength() //return the count of records
 6. get record
    * getRecord(id) //return the registered value
-7. lopp through records
+7. loop through records
    * loop(callback,options)
        * callback : function receive the current record
        * options : json object to set the start and end point for the loop
