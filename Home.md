@@ -33,4 +33,24 @@ exemples
    * getRecord(id) //return the registered value
 7. lopp through records
    * loop(callback,options)
+       * callback : function receive the current record
+       * options : json object to set the start and end point for the loop
+          * from : start position 
+          * to :  end postion
 
+       example:
+
+          file.loop(function(record,{from:2,to:10}){
+            console.log(record)
+          })
+
+8. find record
+   * find(callback)
+      * callback a function accept the current record and work like an array filter . the function return every record match the condition 
+
+             var results = file.find(function(record){
+               return record== "hello world"
+             })
+             // return an array
+             // results equal to ['hello world']
+   
