@@ -14,3 +14,12 @@ exemples
     // console.log 
     // {id=1,value:"hello world"}
     // {id=1,value:"hello world!!!"}
+
+1. **initiate DataFs class**
+
+    * const {DataFs} = require("./index")
+    * var file = new DataFs(filepath)
+2. **insert**
+   * file.insert(id,value)
+      * id : a unique alphanumeric value
+      * value : any type supported by [Serialization API](https://nodejs.org/dist/latest-v8.x/docs/api/v8.html#v8_v8_serialize_value) string ,number ,json object ,map ,set
