@@ -40,9 +40,9 @@ exemples
 
        example:
 
-          file.loop(function(record,{from:2,to:10}){
-            console.log(record)
-          })
+          file.loop(function(record,id){
+            console.log(record,id)
+          },{from:2,to:10})
 
 8. find record
    * find(callback)
