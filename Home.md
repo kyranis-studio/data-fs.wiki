@@ -72,8 +72,8 @@ this function is used to defragment the file
 * onError(callback)
 
        file.onError(function(error){
-    console.log(error)
-})
+         console.log(error)
+       })
 
 
 
