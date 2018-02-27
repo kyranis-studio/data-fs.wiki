@@ -53,4 +53,24 @@ exemples
              })
              // return an array
              // results equal to ['hello world']
-   
+ 9. dataMap
+* dataMap()
+
+a function return an array represent the real state of records ,this function can be used for graphic representation 
+
+10. fragIndex
+* fragIndex()
+
+this function return the fragmentation index of the file this function maybe used for maintenance and to decide when defragmentation must be executed
+
+11. defrag
+* defrag()
+
+this function is used to defragment the file
+12. onError
+* onError(callback)
+
+
+
+
+
