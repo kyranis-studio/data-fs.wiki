@@ -36,7 +36,7 @@ exemples
        * callback : function receive the current record
        * options : json object to set the start and end point for the loop
           * from : start position 
-          * to :  end postion
+          * to :  end position [ a negative number can be user to count from last element example -1 = to last item -2 = last item -1 ] 
 
        example:
 
@@ -70,6 +70,10 @@ this function is used to defragment the file
 
 12. onError
 * onError(callback)
+
+       file.onError(function(error){
+    console.log(error)
+})
 
 
 
