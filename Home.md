@@ -67,6 +67,7 @@ this function return the fragmentation index of the file this function maybe use
 * defrag()
 
 this function is used to defragment the file
+
 12. onError
 * onError(callback)
 
